@@ -12,6 +12,7 @@ fonte o artigo correspondente da Wikipédia em português.
 | `musica-brasileira` | Música brasileira | Cultura | 42 | Choro, Era do Rádio, bossa nova, festivais, Jovem Guarda, Tropicália, rock dos anos 80 |
 | `classicos-da-literatura-brasileira` | Clássicos da literatura brasileira | Cultura | 46 | Escolas literárias, do Quinhentismo à literatura contemporânea |
 | `selecao-brasileira-nas-copas-do-mundo` | Seleção brasileira nas Copas do Mundo | Esporte | 21 | Era Pelé, jejum de 24 anos, era do penta |
+| `novelas-da-tv-globo` | Novelas da TV Globo | Cultura | 347 | Faixas das seis, sete, oito, nove, dez e onze |
 
 ## Carregando
 
@@ -20,7 +21,7 @@ Com o Postgres do `docker compose` rodando e o usuário `klausner` criado (o ser
 ```bash
 cd backend
 go run ./cmd/importar-csv -testar   # confere os arquivos sem gravar nada
-go run ./cmd/importar-csv           # cria as 7 timelines no banco
+go run ./cmd/importar-csv           # cria as 8 timelines no banco
 ```
 
 Opções: `-dono <handle>` muda o dono, `-so slug1,slug2` importa só algumas, `-substituir` apaga e
